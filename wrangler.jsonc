@@ -9,7 +9,11 @@
     "html_handling": "auto-trailing-slash",
     // Unknown paths get dist/404.html with status 404.
     "not_found_handling": "404-page"
-  }
-  // To use your own domain, add it here (or in the Cloudflare dashboard) and set SITE_URL:
-  // "routes": [{ "pattern": "douban.example.com", "custom_domain": true }]
+  },
+  // Cloudflare creates the DNS record and the certificate on first deploy.
+  // The zone (ralfz.com) must be in the same Cloudflare account.
+  // Keep SITE_URL (GitHub variable) the same as this domain.
+  "routes": [{ "pattern": "douban-weekly-best.ralfz.com", "custom_domain": true }],
+  // No *.workers.dev copy of the site, so search engines see one address.
+  "workers_dev": false
 }
