@@ -1,0 +1,16 @@
+{
+  "name": "douban-weekly-best",
+  "version": "1.0.0",
+  "private": true,
+  "description": "豆瓣电影一周口碑榜历史存档：每周抓取数据，生成静态网站",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "update": "node scripts/update.js",
+    "build": "node scripts/build.js",
+    "preview": "node scripts/preview.js",
+    "test": "node --test"
+  }
+}

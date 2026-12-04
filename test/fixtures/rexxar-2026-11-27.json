@@ -1,0 +1,204 @@
+{
+  "start": 0,
+  "count": 10,
+  "total": 10,
+  "subject_collection": {
+    "id": "movie_weekly_best",
+    "name": "一周口碑电影榜",
+    "description": "每周五更新；关注榜单，第一时间了解最新口碑佳片。",
+    "updated_at": "2026-11-27 16:29:41",
+    "rank_type": "weekly"
+  },
+  "subject_collection_items": [
+    {
+      "id": "37215318",
+      "title": "黑球",
+      "rank": 1,
+      "rank_value": 1,
+      "rank_value_changed": 1,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/37215318/",
+      "type": "movie",
+      "card_subtitle": "2026 / 西班牙 法国 / 剧情 同性 历史 / 哈维尔·安布罗希 哈维尔·卡尔沃 / 吉塔里卡·德拉富恩特 米格尔·贝尔纳尔德阿尤",
+      "rating": {
+        "count": 53510,
+        "max": 10,
+        "star_count": 4.5,
+        "value": 8.7
+      }
+    },
+    {
+      "id": "38643086",
+      "title": "一切如你所见",
+      "rank": 2,
+      "rank_value": 2,
+      "rank_value_changed": 9,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/38643086/",
+      "type": "movie",
+      "card_subtitle": "2026 / 美国 / 纪录片 犯罪 / 内森·菲尔德 兰斯·奥本海姆 / 伊丽莎白·霍姆斯 内森·菲尔德",
+      "rating": {
+        "count": 32193,
+        "max": 10,
+        "star_count": 4.0,
+        "value": 8.5
+      }
+    },
+    {
+      "id": "36847425",
+      "title": "可能的爱",
+      "rank": 3,
+      "rank_value": 3,
+      "rank_value_changed": 2,
+      "trend_up": false,
+      "trend_down": true,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/36847425/",
+      "type": "movie",
+      "card_subtitle": "2026 / 韩国 / 剧情 爱情 / 李沧东 / 全度妍 薛景求",
+      "rating": {
+        "count": 99618,
+        "max": 10,
+        "star_count": 4.5,
+        "value": 8.6
+      }
+    },
+    {
+      "id": "37168181",
+      "title": "峡湾",
+      "rank": 4,
+      "rank_value": 4,
+      "rank_value_changed": 7,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/37168181/",
+      "type": "movie",
+      "card_subtitle": "2026 / 罗马尼亚 法国 挪威 丹麦 芬兰 瑞典 / 剧情 惊悚 / 克里斯蒂安·蒙吉 / 塞巴斯蒂安·斯坦 雷娜特·赖因斯夫",
+      "rating": {
+        "count": 15511,
+        "max": 10,
+        "star_count": 4.0,
+        "value": 8.0
+      }
+    },
+    {
+      "id": "37383586",
+      "title": "童话继姐妹",
+      "rank": 5,
+      "rank_value": 5,
+      "rank_value_changed": 6,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/37383586/",
+      "type": "movie",
+      "card_subtitle": "2026 / 美国 / 喜剧 动画 奇幻 冒险 / 约翰·瑞帕 祖小云 / 黄阿丽 阿曼达·塞弗里德",
+      "rating": {
+        "count": 4300,
+        "max": 10,
+        "star_count": 4.0,
+        "value": 7.7
+      }
+    },
+    {
+      "id": "37148241",
+      "title": "懦夫",
+      "rank": 6,
+      "rank_value": 6,
+      "rank_value_changed": 2,
+      "trend_up": false,
+      "trend_down": true,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/37148241/",
+      "type": "movie",
+      "card_subtitle": "2026 / 比利时 法国 荷兰 / 剧情 爱情 同性 历史 战争 / 卢卡斯·德霍特 / 伊曼纽尔·马基亚 瓦伦丁·坎帕涅",
+      "rating": {
+        "count": 7048,
+        "max": 10,
+        "star_count": 4.0,
+        "value": 7.5
+      }
+    },
+    {
+      "id": "38586131",
+      "title": "多萝西",
+      "rank": 7,
+      "rank_value": 7,
+      "rank_value_changed": 4,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/38586131/",
+      "type": "movie",
+      "card_subtitle": "2026 / 印度 / 剧情 动作 爱情 犯罪 冒险 / 卡尔蒂克·苏巴拉杰 / 萨南斯 里希坎斯",
+      "rating": {
+        "count": 938,
+        "max": 10,
+        "star_count": 4.0,
+        "value": 8.0
+      }
+    },
+    {
+      "id": "36618556",
+      "title": "编个丈夫",
+      "rank": 8,
+      "rank_value": 8,
+      "rank_value_changed": 3,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/36618556/",
+      "type": "movie",
+      "card_subtitle": "2026 / 美国 英国 / 剧情 爱情 奇幻 / 埃莉诺·威尔逊 亚历克斯·休斯顿·费希尔 / 奥利维娅·科尔曼 亚历山大·斯卡斯加德",
+      "rating": {
+        "count": 4525,
+        "max": 10,
+        "star_count": 3.5,
+        "value": 7.4
+      }
+    },
+    {
+      "id": "37305697",
+      "title": "蚊子杯：最后一役",
+      "rank": 9,
+      "rank_value": 9,
+      "rank_value_changed": 2,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/37305697/",
+      "type": "movie",
+      "card_subtitle": "2026 / 美国 / 剧情 历史 战争 / 彼得·博格 / 尼古拉斯·加利齐纳 比尔·斯卡斯加德",
+      "rating": {
+        "count": 3530,
+        "max": 10,
+        "star_count": 3.5,
+        "value": 7.3
+      }
+    },
+    {
+      "id": "35954702",
+      "title": "向往的冒险",
+      "rank": 10,
+      "rank_value": 10,
+      "rank_value_changed": 1,
+      "trend_up": true,
+      "trend_down": false,
+      "trend_equal": false,
+      "url": "https://movie.douban.com/subject/35954702/",
+      "type": "movie",
+      "card_subtitle": "2026 / 德国 法国 保加利亚 奥地利 / 剧情 / 瓦莱斯卡·格里策巴赫 / 亚娜·拉德娃 苏莱曼·阿利洛夫·莱蒂福夫",
+      "rating": {
+        "count": 870,
+        "max": 10,
+        "star_count": 3.5,
+        "value": 6.8
+      }
+    }
+  ]
+}

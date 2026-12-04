@@ -1,0 +1,22 @@
+{
+  "year": 2026,
+  "weeks": [
+    {
+      "date": "2026-11-27",
+      "source": "rexxar",
+      "fetchedAt": "2026-12-04T06:27:22Z",
+      "movies": [
+        { "rank": 1, "id": "37215318", "title": "黑球", "change": 1 },
+        { "rank": 2, "id": "38643086", "title": "一切如你所见", "change": 9 },
+        { "rank": 3, "id": "36847425", "title": "可能的爱", "change": -2 },
+        { "rank": 4, "id": "37168181", "title": "峡湾", "change": 7 },
+        { "rank": 5, "id": "37383586", "title": "童话继姐妹", "change": 6 },
+        { "rank": 6, "id": "37148241", "title": "懦夫", "change": -2 },
+        { "rank": 7, "id": "38586131", "title": "多萝西", "change": 4 },
+        { "rank": 8, "id": "36618556", "title": "编个丈夫", "change": 3 },
+        { "rank": 9, "id": "37305697", "title": "蚊子杯：最后一役", "change": 2 },
+        { "rank": 10, "id": "35954702", "title": "向往的冒险", "change": 1 }
+      ]
+    }
+  ]
+}

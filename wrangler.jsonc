@@ -1,0 +1,15 @@
+// Cloudflare Workers config: a static site with no server code.
+// `wrangler deploy` uploads dist/ (run `npm run build` first).
+{
+  "name": "douban-weekly-best",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    // /2026/11-27 → /2026/11-27/ (serves /2026/11-27/index.html)
+    "html_handling": "auto-trailing-slash",
+    // Unknown paths get dist/404.html with status 404.
+    "not_found_handling": "404-page"
+  }
+  // To use your own domain, add it here (or in the Cloudflare dashboard) and set SITE_URL:
+  // "routes": [{ "pattern": "douban.example.com", "custom_domain": true }]
+}
