@@ -22,6 +22,9 @@ for (const file of await listYearFiles()) {
       assert.equal(week.date.slice(0, 4), String(year), `${week.date} is in the wrong file`);
       assert.ok(week.date > previous, `${week.date} is not sorted or is repeated`);
       assert.ok(SOURCES.includes(week.source), `${week.date}: unknown source ${week.source}`);
+      if (week.source === 'wayback') {
+        assert.match(week.snapshot ?? '', /^https:\/\/web\.archive\.org\/web\/\d{14}\//, `${week.date}: snapshot link`);
+      }
       checkMovies(week.movies);
       previous = week.date;
     }

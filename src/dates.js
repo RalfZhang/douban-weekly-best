@@ -29,6 +29,11 @@ export function fridayOnOrBefore(date) {
   return addDays(date, -((weekday(date) + 2) % 7));
 }
 
+/** The Friday closest to the date (at most 3 days away): the week a chart belongs to. */
+export function nearestFriday(date) {
+  return addDays(date, ((8 - weekday(date)) % 7) - 3);
+}
+
 /**
  * Douban shows dates without a year ("11月27日"). Return the latest date with
  * this month and day that is not after `refDate` (one day of slack allowed).

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { addDays, beijingDate, fridayOnOrBefore, isIsoDate, resolveMonthDay, waybackTime } from '../src/dates.js';
+import { addDays, beijingDate, fridayOnOrBefore, isIsoDate, nearestFriday, resolveMonthDay, waybackTime } from '../src/dates.js';
 
 test('beijingDate uses UTC+8', () => {
   assert.equal(beijingDate(new Date('2026-11-27T15:59:59Z')), '2026-11-27');
@@ -16,6 +16,15 @@ test('fridayOnOrBefore', () => {
   assert.equal(fridayOnOrBefore('2026-12-03'), '2026-11-27'); // Thursday
   assert.equal(fridayOnOrBefore('2026-12-04'), '2026-12-04');
   assert.equal(fridayOnOrBefore('2027-01-01'), '2027-01-01');
+});
+
+test('nearestFriday', () => {
+  assert.equal(nearestFriday('2026-11-27'), '2026-11-27');
+  assert.equal(nearestFriday('2026-11-26'), '2026-11-27'); // Thursday
+  assert.equal(nearestFriday('2026-11-28'), '2026-11-27'); // Saturday
+  assert.equal(nearestFriday('2026-11-30'), '2026-11-27'); // Monday
+  assert.equal(nearestFriday('2026-12-01'), '2026-12-04'); // Tuesday
+  assert.equal(nearestFriday('2026-12-02'), '2026-12-04'); // Wednesday
 });
 
 test('addDays crosses months and years', () => {

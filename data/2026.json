@@ -2,6 +2,852 @@
   "year": 2026,
   "weeks": [
     {
+      "date": "2026-01-02",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260104132152/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37284269", "title": "3670", "change": 3 },
+        { "rank": 2, "id": "36471230", "title": "唯有追忆", "change": -1 },
+        { "rank": 3, "id": "36907263", "title": "百米。", "change": 8 },
+        { "rank": 4, "id": "35419153", "title": "利刃出鞘3", "change": -1 },
+        { "rank": 5, "id": "35461578", "title": "用武之地", "change": 6 },
+        { "rank": 6, "id": "5348089", "title": "阿凡达：火与烬", "change": 2 },
+        { "rank": 7, "id": "36413501", "title": "情感价值", "change": 0 },
+        { "rank": 8, "id": "36942731", "title": "普通的孩子", "change": -2 },
+        { "rank": 9, "id": "36707354", "title": "永恒站", "change": 0 },
+        { "rank": 10, "id": "36148716", "title": "有用的鬼", "change": 0 }
+      ]
+    },
+    {
+      "date": "2026-01-09",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260115073459/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37153703", "title": "距安德烈夫卡2000米", "change": 10 },
+        { "rank": 2, "id": "36907263", "title": "一百米", "change": 1 },
+        { "rank": 3, "id": "37284269", "title": "3670", "change": -2 },
+        { "rank": 4, "id": "36942731", "title": "普通的孩子", "change": 4 },
+        { "rank": 5, "id": "36904780", "title": "真理与背叛", "change": 6 },
+        { "rank": 6, "id": "36679932", "title": "纽伦堡", "change": 5 },
+        { "rank": 7, "id": "36575268", "title": "朝圣", "change": 4 },
+        { "rank": 8, "id": "37236843", "title": "再见琼", "change": 3 },
+        { "rank": 9, "id": "36795366", "title": "猛虎末路", "change": 2 },
+        { "rank": 10, "id": "37107803", "title": "捏造", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-01-16",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260118072909/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37153703", "title": "距安德烈夫卡2000米", "change": 0 },
+        { "rank": 2, "id": "36860441", "title": "妥瑞氏与我", "change": 9 },
+        { "rank": 3, "id": "36907263", "title": "百米。", "change": -1 },
+        { "rank": 4, "id": "36493869", "title": "天空的另一面", "change": 7 },
+        { "rank": 5, "id": "36904780", "title": "真理与背叛", "change": 0 },
+        { "rank": 6, "id": "36650662", "title": "临租家庭", "change": 5 },
+        { "rank": 7, "id": "35740377", "title": "弗兰茨", "change": 4 },
+        { "rank": 8, "id": "35911808", "title": "动物寓言集，植物标本集，化石集", "change": 3 },
+        { "rank": 9, "id": "36652095", "title": "会见波尔布特", "change": 2 },
+        { "rank": 10, "id": "35699905", "title": "落叶球", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-01-23",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260129005611/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36860441", "title": "妥瑞氏与我" },
+        { "rank": 2, "id": "36697078", "title": "密探" },
+        { "rank": 3, "id": "37153703", "title": "距安德烈夫卡2000米" },
+        { "rank": 4, "id": "36907263", "title": "百米。" },
+        { "rank": 5, "id": "36493869", "title": "天空的另一面" },
+        { "rank": 6, "id": "36650662", "title": "临租家庭" },
+        { "rank": 7, "id": "36416363", "title": "最后的维京人" },
+        { "rank": 8, "id": "37445715", "title": "欣德·拉贾布之声" },
+        { "rank": 9, "id": "36191140", "title": "正面还是反面？" },
+        { "rank": 10, "id": "35740377", "title": "弗兰茨" }
+      ]
+    },
+    {
+      "date": "2026-01-30",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260201062145/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37825206", "title": "超时空辉夜姬！", "change": 10 },
+        { "rank": 2, "id": "36766190", "title": "国宝", "change": 9 },
+        { "rank": 3, "id": "37206512", "title": "我一无所有：朗兹曼的《浩劫》", "change": 8 },
+        { "rank": 4, "id": "36909312", "title": "翠湖", "change": 7 },
+        { "rank": 5, "id": "36697078", "title": "密探", "change": -3 },
+        { "rank": 6, "id": "36959147", "title": "奥利维娅与云", "change": 5 },
+        { "rank": 7, "id": "36860441", "title": "妥瑞氏与我", "change": -6 },
+        { "rank": 8, "id": "36749573", "title": "极限审判", "change": 3 },
+        { "rank": 9, "id": "36650662", "title": "临租家庭", "change": -3 },
+        { "rank": 10, "id": "35972393", "title": "村在天堂边", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-02-06",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260212172903/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35618471", "title": "哈姆奈特" },
+        { "rank": 2, "id": "36766190", "title": "国宝" },
+        { "rank": 3, "id": "36977669", "title": "东北警察故事3" },
+        { "rank": 4, "id": "36909312", "title": "翠湖" },
+        { "rank": 5, "id": "36697078", "title": "密探" },
+        { "rank": 6, "id": "36206660", "title": "是的" },
+        { "rank": 7, "id": "36650662", "title": "临租家庭" },
+        { "rank": 8, "id": "36093535", "title": "我家的事" },
+        { "rank": 9, "id": "36913048", "title": "远山淡影" },
+        { "rank": 10, "id": "36367195", "title": "家弑服务" }
+      ]
+    },
+    {
+      "date": "2026-02-13",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260218223304/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35618471", "title": "哈姆奈特" },
+        { "rank": 2, "id": "36697078", "title": "密探" },
+        { "rank": 3, "id": "36766190", "title": "国宝" },
+        { "rank": 4, "id": "36206660", "title": "是的" },
+        { "rank": 5, "id": "36367195", "title": "家弑服务" },
+        { "rank": 6, "id": "36691620", "title": "至尊马蒂" },
+        { "rank": 7, "id": "37143216", "title": "恩典" },
+        { "rank": 8, "id": "36093535", "title": "我家的事" },
+        { "rank": 9, "id": "36913048", "title": "远山淡影" },
+        { "rank": 10, "id": "35202820", "title": "柔似蜜" }
+      ]
+    },
+    {
+      "date": "2026-02-20",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260222142600/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35618471", "title": "哈姆奈特", "change": 0 },
+        { "rank": 2, "id": "36691620", "title": "至尊马蒂", "change": 4 },
+        { "rank": 3, "id": "36206660", "title": "是的", "change": 1 },
+        { "rank": 4, "id": "37311135", "title": "飞驰人生3", "change": 7 },
+        { "rank": 5, "id": "36474027", "title": "镖人：风起大漠", "change": 6 },
+        { "rank": 6, "id": "36367195", "title": "家弑服务", "change": -1 },
+        { "rank": 7, "id": "37143216", "title": "恩典", "change": 0 },
+        { "rank": 8, "id": "36883105", "title": "星河入梦", "change": 3 },
+        { "rank": 9, "id": "36093535", "title": "我家的事", "change": -1 },
+        { "rank": 10, "id": "36986482", "title": "女孩", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260304152258/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36207047", "title": "诗人" },
+        { "rank": 2, "id": "35618471", "title": "哈姆奈特" },
+        { "rank": 3, "id": "35346268", "title": "时空奇旅" },
+        { "rank": 4, "id": "37213104", "title": "东京出租车" },
+        { "rank": 5, "id": "37375594", "title": "夜王" },
+        { "rank": 6, "id": "36085606", "title": "好孩子" },
+        { "rank": 7, "id": "36691620", "title": "至尊马蒂" },
+        { "rank": 8, "id": "37143216", "title": "恩典" },
+        { "rank": 9, "id": "36367195", "title": "家弑服务" },
+        { "rank": 10, "id": "37806619", "title": "这就是我" }
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260312162102/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36919136", "title": "爱的证明" },
+        { "rank": 2, "id": "37213104", "title": "东京出租车" },
+        { "rank": 3, "id": "36207047", "title": "诗人" },
+        { "rank": 4, "id": "36689647", "title": "遇见世界" },
+        { "rank": 5, "id": "36085606", "title": "好孩子" },
+        { "rank": 6, "id": "35930441", "title": "后来的我们" },
+        { "rank": 7, "id": "36728357", "title": "新凯旋门" },
+        { "rank": 8, "id": "37284351", "title": "局外人" },
+        { "rank": 9, "id": "36691620", "title": "至尊马蒂" },
+        { "rank": 10, "id": "37168695", "title": "草莓月亮" }
+      ]
+    },
+    {
+      "date": "2026-03-13",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260319081242/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36919136", "title": "爱的证明" },
+        { "rank": 2, "id": "37213104", "title": "东京出租车" },
+        { "rank": 3, "id": "36207047", "title": "诗人" },
+        { "rank": 4, "id": "36085606", "title": "好孩子" },
+        { "rank": 5, "id": "36689647", "title": "遇见世界" },
+        { "rank": 6, "id": "36728357", "title": "新凯旋门" },
+        { "rank": 7, "id": "35930441", "title": "后来的我们" },
+        { "rank": 8, "id": "37284351", "title": "局外人" },
+        { "rank": 9, "id": "36777886", "title": "团战之夜" },
+        { "rank": 10, "id": "26335563", "title": "孔雀舞曲" }
+      ]
+    },
+    {
+      "date": "2026-03-20",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260320153815/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36919136", "title": "爱的证明", "change": 0 },
+        { "rank": 2, "id": "37153810", "title": "反对普京的无名先生", "change": 9 },
+        { "rank": 3, "id": "38360450", "title": "路易斯·泰鲁：解构男性圈", "change": 8 },
+        { "rank": 4, "id": "36900800", "title": "马拉加街夕阳红", "change": 7 },
+        { "rank": 5, "id": "35897396", "title": "风来之所", "change": 6 },
+        { "rank": 6, "id": "37322522", "title": "愚者的身份", "change": 5 },
+        { "rank": 7, "id": "37040000", "title": "柔情挚我", "change": 4 },
+        { "rank": 8, "id": "36901008", "title": "洛杉矶劫案", "change": 3 },
+        { "rank": 9, "id": "30382501", "title": "浴血黑帮：不朽传奇", "change": 2 },
+        { "rank": 10, "id": "36764643", "title": "阿特罗皮亚", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-03-27",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260331154316/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35010610", "title": "挽救计划" },
+        { "rank": 2, "id": "36999793", "title": "河狸变身计划" },
+        { "rank": 3, "id": "37153810", "title": "反对普京的无名先生" },
+        { "rank": 4, "id": "36900800", "title": "马拉加街夕阳红" },
+        { "rank": 5, "id": "36689647", "title": "遇见世界" },
+        { "rank": 6, "id": "37144851", "title": "137号案件" },
+        { "rank": 7, "id": "37259274", "title": "挫败的人生劫案" },
+        { "rank": 8, "id": "35897396", "title": "风来之所" },
+        { "rank": 9, "id": "38360450", "title": "路易斯·泰鲁：解构男性圈" },
+        { "rank": 10, "id": "34864022", "title": "请求救援" }
+      ]
+    },
+    {
+      "date": "2026-04-03",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260404075113/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35010610", "title": "挽救计划", "change": 0 },
+        { "rank": 2, "id": "36486147", "title": "总统的蛋糕", "change": 9 },
+        { "rank": 3, "id": "36999793", "title": "河狸变身计划", "change": -1 },
+        { "rank": 4, "id": "35400515", "title": "白天是阿波罗，晚上是雅典娜", "change": 7 },
+        { "rank": 5, "id": "37144851", "title": "137号案件", "change": 1 },
+        { "rank": 6, "id": "37227650", "title": "旅途中的日子", "change": 5 },
+        { "rank": 7, "id": "35897396", "title": "风来之所", "change": 1 },
+        { "rank": 8, "id": "26022233", "title": "蜂蜜的针", "change": 3 },
+        { "rank": 9, "id": "36910970", "title": "奇迹梦之队", "change": 2 },
+        { "rank": 10, "id": "36955318", "title": "留存的爱", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-04-10",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260416042429/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35010610", "title": "挽救计划" },
+        { "rank": 2, "id": "37332784", "title": "我，许可" },
+        { "rank": 3, "id": "36486147", "title": "总统的蛋糕" },
+        { "rank": 4, "id": "37227650", "title": "旅途中的日子" },
+        { "rank": 5, "id": "36999793", "title": "河狸变身计划" },
+        { "rank": 6, "id": "37077505", "title": "爆弹" },
+        { "rank": 7, "id": "35400515", "title": "白天是阿波罗，晚上是雅典娜" },
+        { "rank": 8, "id": "37144851", "title": "137号案件" },
+        { "rank": 9, "id": "36806351", "title": "超级马力欧银河大电影" },
+        { "rank": 10, "id": "36821362", "title": "风中的洛朗" }
+      ]
+    },
+    {
+      "date": "2026-04-17",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260422215502/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37332784", "title": "我，许可" },
+        { "rank": 2, "id": "35010610", "title": "挽救计划" },
+        { "rank": 3, "id": "36486147", "title": "总统的蛋糕" },
+        { "rank": 4, "id": "37144851", "title": "137号案件" },
+        { "rank": 5, "id": "37077505", "title": "爆弹" },
+        { "rank": 6, "id": "37227650", "title": "旅途中的日子" },
+        { "rank": 7, "id": "37231952", "title": "父影之下" },
+        { "rank": 8, "id": "37213494", "title": "尼瓦那乐队秀：电影版" },
+        { "rank": 9, "id": "36821452", "title": "尼诺" },
+        { "rank": 10, "id": "37279599", "title": "佐藤妻夫物语" }
+      ]
+    },
+    {
+      "date": "2026-04-24",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260426002351/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36486147", "title": "总统的蛋糕", "change": 2 },
+        { "rank": 2, "id": "26967871", "title": "寂静的朋友", "change": 9 },
+        { "rank": 3, "id": "37019075", "title": "蒙特利尔，我的美人", "change": 8 },
+        { "rank": 4, "id": "37231952", "title": "父影之下", "change": 3 },
+        { "rank": 5, "id": "37332784", "title": "我，许可", "change": -4 },
+        { "rank": 6, "id": "37049323", "title": "秒速5厘米", "change": 5 },
+        { "rank": 7, "id": "37213494", "title": "尼瓦那乐队秀：电影版", "change": 1 },
+        { "rank": 8, "id": "36219411", "title": "像我这样的爱情", "change": 3 },
+        { "rank": 9, "id": "37279599", "title": "佐藤妻夫物语", "change": 1 },
+        { "rank": 10, "id": "26335563", "title": "孔雀舞曲", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-05-01",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260506003755/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116612", "title": "世界的主人" },
+        { "rank": 2, "id": "26967871", "title": "寂静的朋友" },
+        { "rank": 3, "id": "37233382", "title": "三声再见" },
+        { "rank": 4, "id": "36909312", "title": "翠湖" },
+        { "rank": 5, "id": "37019075", "title": "蒙特利尔，我的美人" },
+        { "rank": 6, "id": "37049323", "title": "秒速5厘米" },
+        { "rank": 7, "id": "37202778", "title": "桑格豪森的渴望" },
+        { "rank": 8, "id": "36219411", "title": "像我这样的爱情" },
+        { "rank": 9, "id": "36926954", "title": "杀的就是你" },
+        { "rank": 10, "id": "37194405", "title": "美味倒数" }
+      ]
+    },
+    {
+      "date": "2026-05-08",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260513115149/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116612", "title": "世界的主人" },
+        { "rank": 2, "id": "37116446", "title": "给阿嬷的情书" },
+        { "rank": 3, "id": "37233382", "title": "三声再见" },
+        { "rank": 4, "id": "36965301", "title": "消失的人" },
+        { "rank": 5, "id": "36978169", "title": "与王生活的男人" },
+        { "rank": 6, "id": "36631864", "title": "奇幻变身大冒险" },
+        { "rank": 7, "id": "36857924", "title": "寒战1994" },
+        { "rank": 8, "id": "37019075", "title": "蒙特利尔，我的美人" },
+        { "rank": 9, "id": "35182657", "title": "母鸡" },
+        { "rank": 10, "id": "36995126", "title": "爱情抓马" }
+      ]
+    },
+    {
+      "date": "2026-05-15",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260521104402/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116446", "title": "给阿嬷的情书" },
+        { "rank": 2, "id": "37116612", "title": "世界的主人" },
+        { "rank": 3, "id": "37069578", "title": "万事顺利" },
+        { "rank": 4, "id": "36631864", "title": "奇幻变身大冒险" },
+        { "rank": 5, "id": "35182657", "title": "母鸡" },
+        { "rank": 6, "id": "34930810", "title": "平场之月" },
+        { "rank": 7, "id": "36995126", "title": "爱情抓马" },
+        { "rank": 8, "id": "36968879", "title": "夏日躁动" },
+        { "rank": 9, "id": "37363811", "title": "最后的KPI" },
+        { "rank": 10, "id": "37090072", "title": "把哥哥变成可以携带的尺寸" }
+      ]
+    },
+    {
+      "date": "2026-05-22",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260526163008/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116446", "title": "给阿嬷的情书", "change": 0 },
+        { "rank": 2, "id": "37116612", "title": "世界的主人", "change": 0 },
+        { "rank": 3, "id": "37005312", "title": "幸运有八只触手", "change": 8 },
+        { "rank": 4, "id": "37069578", "title": "万事顺利", "change": -1 },
+        { "rank": 5, "id": "36631864", "title": "奇幻变身大冒险", "change": -1 },
+        { "rank": 6, "id": "36968879", "title": "夏日躁动", "change": 2 },
+        { "rank": 7, "id": "34930810", "title": "平场之月", "change": -1 },
+        { "rank": 8, "id": "37295472", "title": "利摩日阳台", "change": 3 },
+        { "rank": 9, "id": "36995126", "title": "爱情抓马", "change": -2 },
+        { "rank": 10, "id": "37363811", "title": "最后的KPI", "change": -1 }
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260604002203/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116446", "title": "给阿嬷的情书" },
+        { "rank": 2, "id": "37312482", "title": "爱上平行时空的你" },
+        { "rank": 3, "id": "36680492", "title": "大濛" },
+        { "rank": 4, "id": "37005312", "title": "幸运有八只触手" },
+        { "rank": 5, "id": "36650632", "title": "狗狗" },
+        { "rank": 6, "id": "37295472", "title": "利摩日阳台" },
+        { "rank": 7, "id": "37089739", "title": "春" },
+        { "rank": 8, "id": "36801843", "title": "青空在上，身在山谷" },
+        { "rank": 9, "id": "37374404", "title": "黑，红，黄" },
+        { "rank": 10, "id": "36174652", "title": "核" }
+      ]
+    },
+    {
+      "date": "2026-06-05",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260611232045/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37116446", "title": "给阿嬷的情书" },
+        { "rank": 2, "id": "36680492", "title": "大濛" },
+        { "rank": 3, "id": "37381022", "title": "我住在凡尔赛的日子" },
+        { "rank": 4, "id": "37312482", "title": "爱上平行时空的你" },
+        { "rank": 5, "id": "36025410", "title": "水与茴香" },
+        { "rank": 6, "id": "36921211", "title": "破石之刃" },
+        { "rank": 7, "id": "37213494", "title": "尼瓦那乐队秀：电影版" },
+        { "rank": 8, "id": "37331509", "title": "明亮的日子" },
+        { "rank": 9, "id": "37193871", "title": "执笔" },
+        { "rank": 10, "id": "36650632", "title": "狗狗" }
+      ]
+    },
+    {
+      "date": "2026-06-12",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260617002844/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36877245", "title": "火遮眼" },
+        { "rank": 2, "id": "36680492", "title": "大濛" },
+        { "rank": 3, "id": "36025410", "title": "水与茴香" },
+        { "rank": 4, "id": "36916000", "title": "诺曼底72小时" },
+        { "rank": 5, "id": "36576765", "title": "双喜" },
+        { "rank": 6, "id": "37381022", "title": "我住在凡尔赛的日子" },
+        { "rank": 7, "id": "36921211", "title": "破石之刃" },
+        { "rank": 8, "id": "37331509", "title": "明亮的日子" },
+        { "rank": 9, "id": "37153826", "title": "杰夫·巴克利，一切从未结束" },
+        { "rank": 10, "id": "37193871", "title": "执笔" }
+      ]
+    },
+    {
+      "date": "2026-06-19",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260621054634/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36916000", "title": "诺曼底72小时", "change": 3 },
+        { "rank": 2, "id": "36877245", "title": "火遮眼", "change": -1 },
+        { "rank": 3, "id": "37381022", "title": "我住在凡尔赛的日子", "change": 3 },
+        { "rank": 4, "id": "36680492", "title": "大濛", "change": -2 },
+        { "rank": 5, "id": "36025410", "title": "水与茴香", "change": -2 },
+        { "rank": 6, "id": "36576765", "title": "双喜", "change": -1 },
+        { "rank": 7, "id": "36921211", "title": "破石之刃", "change": 0 },
+        { "rank": 8, "id": "37331509", "title": "明亮的日子", "change": 0 },
+        { "rank": 9, "id": "37193871", "title": "执笔", "change": 1 },
+        { "rank": 10, "id": "38407729", "title": "单程夜航", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-06-26",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260628051846/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36238849", "title": "玩具总动员5", "change": 10 },
+        { "rank": 2, "id": "36916000", "title": "诺曼底72小时", "change": -1 },
+        { "rank": 3, "id": "37381022", "title": "我住在凡尔赛的日子", "change": 0 },
+        { "rank": 4, "id": "36877245", "title": "火遮眼", "change": -2 },
+        { "rank": 5, "id": "36680492", "title": "大濛", "change": -1 },
+        { "rank": 6, "id": "36918069", "title": "绵羊侦探团", "change": 5 },
+        { "rank": 7, "id": "36812879", "title": "抓特务", "change": 4 },
+        { "rank": 8, "id": "37426125", "title": "我的喜悦夏天", "change": 3 },
+        { "rank": 9, "id": "36576765", "title": "双喜", "change": -3 },
+        { "rank": 10, "id": "38423461", "title": "心门之外", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-07-03",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260706012037/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36238849", "title": "玩具总动员5", "change": 0 },
+        { "rank": 2, "id": "37381022", "title": "我住在凡尔赛的日子", "change": 1 },
+        { "rank": 3, "id": "37450627", "title": "痴迷", "change": 8 },
+        { "rank": 4, "id": "36680492", "title": "大濛", "change": 1 },
+        { "rank": 5, "id": "36315000", "title": "爸爸", "change": 6 },
+        { "rank": 6, "id": "36918069", "title": "绵羊侦探团", "change": 0 },
+        { "rank": 7, "id": "36912404", "title": "寻找艾米丽", "change": 4 },
+        { "rank": 8, "id": "33455977", "title": "真爱留声", "change": 3 },
+        { "rank": 9, "id": "37426125", "title": "我的喜悦夏天", "change": -1 },
+        { "rank": 10, "id": "36576305", "title": "女孩不平凡", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-07-10",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260716100345/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36238849", "title": "玩具总动员5" },
+        { "rank": 2, "id": "37450627", "title": "痴迷" },
+        { "rank": 3, "id": "38468286", "title": "女子当参政" },
+        { "rank": 4, "id": "35375277", "title": "纳斯卡女士" },
+        { "rank": 5, "id": "36912404", "title": "寻找艾米丽" },
+        { "rank": 6, "id": "37346409", "title": "她回来的那天" },
+        { "rank": 7, "id": "38423461", "title": "心门之外" },
+        { "rank": 8, "id": "33455977", "title": "真爱留声" },
+        { "rank": 9, "id": "36576305", "title": "女孩不平凡" },
+        { "rank": 10, "id": "38482204", "title": "母性本能：得州夺胎案" }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260723194922/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "38468286", "title": "女子当参政" },
+        { "rank": 2, "id": "37450627", "title": "痴迷" },
+        { "rank": 3, "id": "37203218", "title": "德瓦克先生，你相信天使吗？" },
+        { "rank": 4, "id": "37346409", "title": "她回来的那天" },
+        { "rank": 5, "id": "37047693", "title": "晚餐" },
+        { "rank": 6, "id": "36302240", "title": "楚门之鼠" },
+        { "rank": 7, "id": "37226590", "title": "陌路同途" },
+        { "rank": 8, "id": "36650563", "title": "被俘的塞万提斯" },
+        { "rank": 9, "id": "37295472", "title": "利摩日阳台" },
+        { "rank": 10, "id": "36235977", "title": "后室" }
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260729050337/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36882191", "title": "八仙！", "change": 10 },
+        { "rank": 2, "id": "36752981", "title": "三国第一部：争洛阳", "change": 9 },
+        { "rank": 3, "id": "38468286", "title": "女子当参政", "change": -2 },
+        { "rank": 4, "id": "37450627", "title": "痴迷", "change": -2 },
+        { "rank": 5, "id": "37326018", "title": "永远心跳漏一拍", "change": 6 },
+        { "rank": 6, "id": "37047693", "title": "晚餐", "change": -1 },
+        { "rank": 7, "id": "37203218", "title": "德瓦克先生，你相信天使吗？", "change": -4 },
+        { "rank": 8, "id": "37321060", "title": "扣篮梦工厂", "change": 3 },
+        { "rank": 9, "id": "36302240", "title": "楚门之鼠", "change": -3 },
+        { "rank": 10, "id": "35919546", "title": "黄色领带", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-07-31",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260805054127/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36882191", "title": "八仙！" },
+        { "rank": 2, "id": "36246195", "title": "蜘蛛侠：崭新之日" },
+        { "rank": 3, "id": "37450627", "title": "痴迷" },
+        { "rank": 4, "id": "37203218", "title": "德瓦克先生，你相信天使吗？" },
+        { "rank": 5, "id": "37326018", "title": "永远心跳漏一拍" },
+        { "rank": 6, "id": "36912404", "title": "寻找艾米丽" },
+        { "rank": 7, "id": "38531965", "title": "有毒爱情故事" },
+        { "rank": 8, "id": "37559942", "title": "利未记" },
+        { "rank": 9, "id": "34938135", "title": "黑色乳汁" },
+        { "rank": 10, "id": "37192173", "title": "阿拉巴马解决方案" }
+      ]
+    },
+    {
+      "date": "2026-08-07",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260810045146/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36808876", "title": "奥德赛", "change": 10 },
+        { "rank": 2, "id": "36246195", "title": "蜘蛛侠：崭新之日", "change": 0 },
+        { "rank": 3, "id": "36882191", "title": "八仙！", "change": -2 },
+        { "rank": 4, "id": "37234857", "title": "无界之环", "change": 7 },
+        { "rank": 5, "id": "37559942", "title": "利未记", "change": 3 },
+        { "rank": 6, "id": "37192173", "title": "阿拉巴马解决方案", "change": 4 },
+        { "rank": 7, "id": "36902713", "title": "一个悲伤而美丽的世界", "change": 4 },
+        { "rank": 8, "id": "34954069", "title": "世外", "change": 3 },
+        { "rank": 9, "id": "35930978", "title": "安昂传奇：最后的气宗", "change": 2 },
+        { "rank": 10, "id": "36767846", "title": "鬼玩人6：炼狱", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260820011112/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35811064", "title": "欢迎来龙餐馆" },
+        { "rank": 2, "id": "36808876", "title": "奥德赛" },
+        { "rank": 3, "id": "35275131", "title": "去你的岛" },
+        { "rank": 4, "id": "36246195", "title": "蜘蛛侠：崭新之日" },
+        { "rank": 5, "id": "35801126", "title": "激情邀约" },
+        { "rank": 6, "id": "37234857", "title": "无界之环" },
+        { "rank": 7, "id": "36922688", "title": "一切从头来过" },
+        { "rank": 8, "id": "37559942", "title": "利未记" },
+        { "rank": 9, "id": "38067530", "title": "废用身" },
+        { "rank": 10, "id": "35633079", "title": "太空见习生" }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260828050407/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35811064", "title": "欢迎来龙餐馆", "change": 0 },
+        { "rank": 2, "id": "36808876", "title": "奥德赛", "change": 0 },
+        { "rank": 3, "id": "35275131", "title": "去你的岛", "change": 0 },
+        { "rank": 4, "id": "35801126", "title": "激情邀约", "change": 1 },
+        { "rank": 5, "id": "37234857", "title": "无界之环", "change": 1 },
+        { "rank": 6, "id": "36960592", "title": "荣光与暗影", "change": 5 },
+        { "rank": 7, "id": "35633079", "title": "太空见习生", "change": 3 },
+        { "rank": 8, "id": "38067530", "title": "废用身", "change": 1 },
+        { "rank": 9, "id": "36922688", "title": "一切从头来过", "change": -2 },
+        { "rank": 10, "id": "35172571", "title": "奶奶身后事", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260903001447/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35811064", "title": "欢迎来龙餐馆" },
+        { "rank": 2, "id": "36808876", "title": "奥德赛" },
+        { "rank": 3, "id": "37331353", "title": "女仆日记" },
+        { "rank": 4, "id": "35801126", "title": "激情邀约" },
+        { "rank": 5, "id": "37234857", "title": "无界之环" },
+        { "rank": 6, "id": "36960592", "title": "荣光与暗影" },
+        { "rank": 7, "id": "35633079", "title": "太空见习生" },
+        { "rank": 8, "id": "38067530", "title": "废用身" },
+        { "rank": 9, "id": "36922688", "title": "一切从头来过" },
+        { "rank": 10, "id": "37116027", "title": "伪钞之王" }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260910115819/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36808876", "title": "奥德赛" },
+        { "rank": 2, "id": "35811064", "title": "欢迎来龙餐馆" },
+        { "rank": 3, "id": "36812879", "title": "抓特务" },
+        { "rank": 4, "id": "35801126", "title": "激情邀约" },
+        { "rank": 5, "id": "37234857", "title": "无界之环" },
+        { "rank": 6, "id": "37331353", "title": "女仆日记" },
+        { "rank": 7, "id": "36907269", "title": "凤仙花" },
+        { "rank": 8, "id": "37116027", "title": "伪钞之王" },
+        { "rank": 9, "id": "36960592", "title": "荣光与暗影" },
+        { "rank": 10, "id": "36922688", "title": "一切从头来过" }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260918071825/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36812879", "title": "抓特务" },
+        { "rank": 2, "id": "36956292", "title": "欧盟制造" },
+        { "rank": 3, "id": "27190137", "title": "歪心狼对阵ACME" },
+        { "rank": 4, "id": "37482099", "title": "银魂剧场版 -吉原炎上篇-" },
+        { "rank": 5, "id": "36907269", "title": "凤仙花" },
+        { "rank": 6, "id": "36439868", "title": "求救信号" },
+        { "rank": 7, "id": "36922688", "title": "一切从头来过" },
+        { "rank": 8, "id": "38481360", "title": "一直在这里" },
+        { "rank": 9, "id": "36513585", "title": "战时离婚指南" },
+        { "rank": 10, "id": "38220877", "title": "夜巡毒枭" }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260923110427/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35322132", "title": "罗斯" },
+        { "rank": 2, "id": "35496965", "title": "童年记忆" },
+        { "rank": 3, "id": "36439868", "title": "求救信号" },
+        { "rank": 4, "id": "27190137", "title": "歪心狼对阵ACME" },
+        { "rank": 5, "id": "36956292", "title": "欧盟制造" },
+        { "rank": 6, "id": "36988706", "title": "百分之十(电影版)" },
+        { "rank": 7, "id": "37193508", "title": "海上心狱" },
+        { "rank": 8, "id": "36907269", "title": "凤仙花" },
+        { "rank": 9, "id": "37002986", "title": "托尼" },
+        { "rank": 10, "id": "37105254", "title": "四减三" }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20260929075957/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35322132", "title": "罗斯", "change": 0 },
+        { "rank": 2, "id": "37193887", "title": "电动维纳斯", "change": 9 },
+        { "rank": 3, "id": "36439868", "title": "求救信号", "change": 0 },
+        { "rank": 4, "id": "36801617", "title": "瘴气营地的青春性事与死亡", "change": 7 },
+        { "rank": 5, "id": "35496965", "title": "童年记忆", "change": -3 },
+        { "rank": 6, "id": "36956292", "title": "欧盟制造", "change": -1 },
+        { "rank": 7, "id": "37193508", "title": "海上心狱", "change": 0 },
+        { "rank": 8, "id": "37295475", "title": "别为往事懊恼", "change": 3 },
+        { "rank": 9, "id": "37228518", "title": "明日之幸", "change": 2 },
+        { "rank": 10, "id": "37002986", "title": "托尼", "change": -1 }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261008224108/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35322132", "title": "罗斯" },
+        { "rank": 2, "id": "36772727", "title": "500英里" },
+        { "rank": 3, "id": "36439868", "title": "求救信号" },
+        { "rank": 4, "id": "37193887", "title": "电动维纳斯" },
+        { "rank": 5, "id": "35496965", "title": "童年记忆" },
+        { "rank": 6, "id": "36801617", "title": "瘴气营地的青春性事与死亡" },
+        { "rank": 7, "id": "37295475", "title": "别为往事懊恼" },
+        { "rank": 8, "id": "36554090", "title": "隐迹之书：重写自我" },
+        { "rank": 9, "id": "37193508", "title": "海上心狱" },
+        { "rank": 10, "id": "37233625", "title": "坂本日常 真人版" }
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261015034758/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "35322132", "title": "罗斯" },
+        { "rank": 2, "id": "37068446", "title": "生化危机：爆发夜" },
+        { "rank": 3, "id": "36828393", "title": "野兽之心" },
+        { "rank": 4, "id": "36772727", "title": "500英里" },
+        { "rank": 5, "id": "36488589", "title": "风暴" },
+        { "rank": 6, "id": "37170498", "title": "怪化猫：蛇神" },
+        { "rank": 7, "id": "37193887", "title": "电动维纳斯" },
+        { "rank": 8, "id": "36554090", "title": "隐迹之书：重写自我" },
+        { "rank": 9, "id": "37899051", "title": "活色生香" },
+        { "rank": 10, "id": "36968728", "title": "火之试炼" }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261019003152/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37068446", "title": "生化危机：爆发夜" },
+        { "rank": 2, "id": "36828393", "title": "野兽之心" },
+        { "rank": 3, "id": "36488589", "title": "风暴" },
+        { "rank": 4, "id": "36772727", "title": "500英里" },
+        { "rank": 5, "id": "37446297", "title": "逃出布迪秀" },
+        { "rank": 6, "id": "37473691", "title": "巴黎绽放的星辰" },
+        { "rank": 7, "id": "37925649", "title": "万人之上：冬攀乔戈里峰" },
+        { "rank": 8, "id": "36554090", "title": "隐迹之书：重写自我" },
+        { "rank": 9, "id": "36968728", "title": "火之试炼" },
+        { "rank": 10, "id": "37170498", "title": "怪化猫：蛇神" }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261029193811/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37322586", "title": "生日快乐" },
+        { "rank": 2, "id": "36887293", "title": "登峰传奇：丹增诺盖" },
+        { "rank": 3, "id": "36623663", "title": "害群之马" },
+        { "rank": 4, "id": "37516455", "title": "杯雪·一战成名" },
+        { "rank": 5, "id": "37446297", "title": "逃出布迪秀" },
+        { "rank": 6, "id": "37068446", "title": "生化危机：爆发夜" },
+        { "rank": 7, "id": "36449264", "title": "一个夜晚与三个夏天" },
+        { "rank": 8, "id": "36828393", "title": "野兽之心" },
+        { "rank": 9, "id": "37925649", "title": "万人之上：冬攀乔戈里峰" },
+        { "rank": 10, "id": "38424785", "title": "眩晕" }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261102132612/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37215318", "title": "黑球" },
+        { "rank": 2, "id": "37322586", "title": "生日快乐" },
+        { "rank": 3, "id": "36623663", "title": "害群之马" },
+        { "rank": 4, "id": "36887293", "title": "登峰传奇：丹增诺盖" },
+        { "rank": 5, "id": "35765242", "title": "茫然女王" },
+        { "rank": 6, "id": "37342630", "title": "突如其来" },
+        { "rank": 7, "id": "37317906", "title": "忘却之岛" },
+        { "rank": 8, "id": "37516455", "title": "杯雪·一战成名" },
+        { "rank": 9, "id": "37446297", "title": "逃出布迪秀" },
+        { "rank": 10, "id": "37002986", "title": "托尼" }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261112234804/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "37215318", "title": "黑球", "change": 0 },
+        { "rank": 2, "id": "36847425", "title": "可能的爱", "change": 9 },
+        { "rank": 3, "id": "36159749", "title": "每时每刻", "change": 8 },
+        { "rank": 4, "id": "37342630", "title": "突如其来", "change": 2 },
+        { "rank": 5, "id": "35765242", "title": "茫然女王", "change": 0 },
+        { "rank": 6, "id": "37516455", "title": "杯雪·一战成名", "change": 2 },
+        { "rank": 7, "id": "37446297", "title": "逃出布迪秀", "change": 2 },
+        { "rank": 8, "id": "36623663", "title": "害群之马", "change": -5 },
+        { "rank": 9, "id": "37317906", "title": "忘却之岛", "change": -2 },
+        { "rank": 10, "id": "36944373", "title": "实习生", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261116072246/https://movie.douban.com/chart",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36847425", "title": "可能的爱", "change": 1 },
+        { "rank": 2, "id": "37215318", "title": "黑球", "change": -1 },
+        { "rank": 3, "id": "37148241", "title": "懦夫", "change": 8 },
+        { "rank": 4, "id": "37342630", "title": "突如其来", "change": 0 },
+        { "rank": 5, "id": "35765242", "title": "茫然女王", "change": 0 },
+        { "rank": 6, "id": "36151274", "title": "吉姆皇后", "change": 5 },
+        { "rank": 7, "id": "36828393", "title": "野兽之心", "change": 4 },
+        { "rank": 8, "id": "36623663", "title": "害群之马", "change": 0 },
+        { "rank": 9, "id": "36159749", "title": "每时每刻", "change": -6 },
+        { "rank": 10, "id": "37923994", "title": "混凝土简史", "change": 1 }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "source": "wayback",
+      "snapshot": "https://web.archive.org/web/20261126102338/https://movie.douban.com/",
+      "fetchedAt": "2026-12-04T08:46:21Z",
+      "movies": [
+        { "rank": 1, "id": "36847425", "title": "可能的爱" },
+        { "rank": 2, "id": "37215318", "title": "黑球" },
+        { "rank": 3, "id": "37822528", "title": "珠穆朗玛：云中彼岸" },
+        { "rank": 4, "id": "37148241", "title": "懦夫" },
+        { "rank": 5, "id": "37342630", "title": "突如其来" },
+        { "rank": 6, "id": "35765242", "title": "茫然女王" },
+        { "rank": 7, "id": "36151274", "title": "吉姆皇后" },
+        { "rank": 8, "id": "37923994", "title": "混凝土简史" },
+        { "rank": 9, "id": "36159749", "title": "每时每刻" },
+        { "rank": 10, "id": "36116464", "title": "阿姆鲁姆" }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "source": "rexxar",
       "fetchedAt": "2026-12-04T06:27:22Z",

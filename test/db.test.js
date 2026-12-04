@@ -3,7 +3,7 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, test } from 'node:test';
-import { loadWeeks, saveWeek } from '../src/db.js';
+import { loadWeeks, saveWeek, saveWeeks } from '../src/db.js';
 
 const dir = await mkdtemp(join(tmpdir(), 'dwb-db-'));
 after(() => rm(dir, { recursive: true, force: true }));
@@ -32,6 +32,15 @@ test('file format: fixed key order, one movie per line', async () => {
   assert.match(text, /"date": "2024-01-05",\n {6}"source": "wayback",\n {6}"snapshot": "[^"]+",\n {6}"fetchedAt"/);
   assert.match(text, /\n {8}\{ "rank": 1, "id": "10", "title": "电影0" \},\n/);
   assert.ok(text.endsWith('}\n'));
+});
+
+test('saveWeeks writes several weeks and years at once', async () => {
+  const sub = join(dir, 'many');
+  await saveWeeks([week('2023-01-06'), week('2022-12-30'), week('2023-01-13')], sub);
+  await saveWeeks([week('2023-01-06', '3')], sub);
+  const weeks = await loadWeeks(sub);
+  assert.deepEqual(weeks.map((w) => w.date), ['2022-12-30', '2023-01-06', '2023-01-13']);
+  assert.equal(weeks[1].movies[0].id, '30');
 });
 
 test('loadWeeks on a missing folder gives an empty list', async () => {

@@ -85,6 +85,7 @@ npm test                                   # 测试（解析器、数据文件�
 npm run update -- --dry-run                # 抓取并打印（即使本周已保存），不保存
 npm run update -- --dry-run --source chart # 只试某个来源：rexxar / chart / jina / wayback
 npm run update                             # 抓取并保存到 data/
+npm run backfill -- 2026 --dry-run         # 从 Wayback 快照补全某年缺少的周（见下文）
 npm run build                              # 生成 dist/（可加 SITE_URL=https://…）
 npm run preview                            # http://localhost:4321/
 ```
@@ -92,10 +93,12 @@ npm run preview                            # http://localhost:4321/
 ```
 data/                 每年一个 JSON 文件
 doc/                  文档
-scripts/              命令行入口：update、notify、build、preview
+scripts/              命令行入口：update、backfill、notify、build、preview
 src/dates.js          北京时间、周五、推算年份
 src/parse.js          解析 rexxar JSON 和豆瓣网页
 src/sources.js        数据来源和依次尝试的逻辑
+src/wayback.js        Wayback Machine 快照列表和下载（限速、缓存）
+src/backfill.js       从快照推算每周的榜单
 src/db.js             读写 data/*.json
 src/notify.js         Telegram 消息
 src/site/             网站生成器和样式
@@ -103,13 +106,41 @@ test/                 测试和网页样本
 wrangler.jsonc        Cloudflare Workers（纯静态资源）配置
 ```
 
-## 以后：补全历史数据
+## 补全历史数据
 
-Internet Archive 从 2016 年起保存了 `movie.douban.com/chart` 和首页的快照，可以用来补全历史：
+用 Internet Archive（Wayback Machine）的快照补全以前的榜单。在本机运行：
 
-- `parseWeeklyHtml()` 已经能解析 2016 年的旧版页面。当时标题是「本周口碑榜」，日期显示为「7月15日 - 7月22日」，取结束日期（周五）。`test/fixtures/` 里有样本。
-- 首页 `movie.douban.com` 的快照更多，也能解析，但没有日期，需要用快照时间推算对应的周五。
-- 补全的数据写入对应年份的文件，`source` 为 `wayback`，并记录 `snapshot`。网站会自动出现新的年份。
+```sh
+npm run backfill -- 2026 --dry-run   # 先看结果，不保存
+npm run backfill -- 2026             # 保存到 data/2026.json
+npm run backfill -- 2016 2017 2018   # 一次补几年
+```
+
+然后检查 `git diff data/`，运行 `npm test`，提交并推送。`deploy.yml` 会自动部署。
+
+**怎么确定日期**
+
+- `movie.douban.com/chart` 的快照：页面上有更新日期和名次变化，直接使用。
+- 首页 `movie.douban.com` 的快照：快照更多，但没有日期，也没有名次变化。日期按快照时间（北京时间）推算：从周六到下个周五 08:00，显示的是前一个周五的榜单。
+- 周五 08:00 以后的首页快照，可能是当天的新榜单，也可能是上周的。只有其中一周已知、并且快照和它不同时，才用它补另一周。
+
+**检查**
+
+- 已保存的周不会被修改，只补缺少的周。
+- 每周最多用 2 个首页快照（最晚的和最早的），两个必须一致。
+- 首页推算出的一周如果和上一周完全相同，说明快照时豆瓣还没更新，或者那周没有更新。这一周跳过。
+- 下一周的名次变化必须和这一周的榜单对得上（豆瓣把新上榜的电影算作「从第 11 名上升」）。对不上时，跳过首页推算的那一周。
+
+**结果**
+
+- 写入对应年份的文件，`source` 为 `wayback`，`snapshot` 是所用的快照。网站会自动出现新的年份。
+- 从首页得到的周没有 `change` 字段。
+
+**注意**
+
+- Wayback Machine 会封锁请求太快的客户端，所以每个请求之间等 4 秒。补一年大约要 5–10 分钟。
+- 下载的快照缓存在 `.cache/wayback/`，再次运行不会重新下载。
+- 2016 年的旧版页面也能解析：标题是「本周口碑榜」，日期是「7月15日 - 7月22日」，取结束日期。`test/fixtures/` 里有样本。
 
 ## 注意
 

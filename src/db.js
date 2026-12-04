@@ -54,18 +54,27 @@ export function makeWeek({ date, source, snapshot, fetchedAt, movies }) {
 
 /** Add a week to its year file, replacing any week with the same date. Returns the file path. */
 export async function saveWeek(week, dir = DATA_DIR) {
-  const year = Number(week.date.slice(0, 4));
-  const file = join(dir, `${year}.json`);
-  let weeks = [];
-  try {
-    weeks = JSON.parse(await readFile(file, 'utf8')).weeks;
-  } catch (err) {
-    if (err.code !== 'ENOENT') throw err;
+  return (await saveWeeks([week], dir))[0];
+}
+
+/** Add weeks to their year files, replacing weeks with the same dates. Returns the file paths. */
+export async function saveWeeks(newWeeks, dir = DATA_DIR) {
+  const files = [];
+  for (const [year, list] of Map.groupBy(newWeeks, (w) => Number(w.date.slice(0, 4)))) {
+    const file = join(dir, `${year}.json`);
+    let weeks = [];
+    try {
+      weeks = JSON.parse(await readFile(file, 'utf8')).weeks;
+    } catch (err) {
+      if (err.code !== 'ENOENT') throw err;
+    }
+    const dates = new Set(list.map((w) => w.date));
+    weeks = weeks.filter((w) => !dates.has(w.date)).concat(list.map(makeWeek)).sort(byDate);
+    await mkdir(dir, { recursive: true });
+    await writeFile(file, formatYear(year, weeks));
+    files.push(file);
   }
-  weeks = weeks.filter((w) => w.date !== week.date).concat(makeWeek(week)).sort(byDate);
-  await mkdir(dir, { recursive: true });
-  await writeFile(file, formatYear(year, weeks));
-  return file;
+  return files;
 }
 
 /** Pretty JSON with one movie per line, so git diffs stay small and readable. */
